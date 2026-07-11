@@ -16,11 +16,11 @@
     <h1>Olá, mundo!</h1>
     <p>Já me livrei da maldição</p>
     <script>
-        var n1 = Number.parseInt(window.prompt('Digite um número: '))
-        var n2 = Number.parseInt(window.prompt('Digite outro número: '))
-        var s = n1 + n2
-        window.alert('A soma dos números escolhidos é ' + s )
-
+        var n1 = Number(window.prompt('Digite um número: '))
+        var n2 = Number(window.prompt('Digite outro número: '))
+        var s = n1 + n2 
+        window.alert(`A soma entre ${n1} e ${n2} é igual a ${s}`)
+        
         var idade = Number.parseInt(window.prompt('Qual sua idade?'))
         var copa = Number.parseInt(window.prompt('Daqui a quantos anos acontecerá a próxima copa?'))
         var soma = idade + copa 
