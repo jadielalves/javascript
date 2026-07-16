@@ -1,1 +1,2 @@
-console.log('O console funcionou corretamente!')
+console.log('funcionou?')
+let idade = 10
