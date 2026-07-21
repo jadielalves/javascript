@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ex009.1</title>
+</head>
+<body>
+    <h1>Qual seu país?</h1>
+
+    País: <input type="text" name="txtpais" id="txtpais"> 
+    <input type="button" value="Verificar" onclick="verify()"> <br> <br>
+
+    <div id="res"></div>
+
+    <script>
+        function verify(){
+            let txtpais = document.getElementById('txtpais')
+
+            let pais = (txtpais.value)
+
+            let res = document.getElementById('res')
+            res.innerHTML = `Seu país: ${pais}`
+
+            if (pais == "Brasil") { // SEMPRE TEM QUE TER ASPAS NO VALOR
+                res.innerHTML += ' <br> Você é brasileiro!'
+            } else {
+                res.innerHTML += ' <br> Você é estrangeiro!'
+            }
+        }
+    </script>
+</body>
+</html>
